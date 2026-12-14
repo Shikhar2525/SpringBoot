@@ -1,0 +1,4 @@
+com/spring/springdemo/entities/User.class
+com/spring/springdemo/TestController.class
+com/spring/springdemo/dao/UserRepository.class
+com/spring/springdemo/SpringdemoApplication.class

@@ -1,14 +1,12 @@
 package com.spring.springdemo;
 
-import org.springframework.stereotype.Controller;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.ResponseBody;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
 
-@Controller
-@ResponseBody
+@RestController
 public class TestController {
-    @RequestMapping("/home")
-    public String firstController(){
-        return "First spring boot project";
+    @GetMapping("/")
+    public String firstController() {
+        return "First spring boot project ";
     }
 }
